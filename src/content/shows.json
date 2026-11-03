@@ -1,5 +1,29 @@
 [
   {
+    "id": "show-2026-11-29-e17923ec9a24c8aa",
+    "date": "2026-11-29",
+    "endDate": null,
+    "dateUncertain": false,
+    "year": 2026,
+    "location": "深圳，中国",
+    "event": "瓦卡奖（Vacat）圆桌",
+    "performance": "Panel Speaker / 圆桌嘉宾",
+    "status": "upcoming",
+    "sources": []
+  },
+  {
+    "id": "show-2026-11-28-2df2decdedce129a",
+    "date": "2026-11-28",
+    "endDate": null,
+    "dateUncertain": false,
+    "year": 2026,
+    "location": "深圳，中国",
+    "event": "瓦卡奖（Vacat）",
+    "performance": "演出（形式待补）",
+    "status": "upcoming",
+    "sources": []
+  },
+  {
     "id": "show-2026-11-18-170",
     "date": "2026-11-18",
     "endDate": null,
@@ -12,18 +36,6 @@
     "sources": []
   },
   {
-    "id": "show-2026-10-28-0c55d19348f2485c",
-    "date": "2026-10-28",
-    "endDate": null,
-    "dateUncertain": false,
-    "year": 2026,
-    "location": "深圳，中国",
-    "event": "瓦卡奖（Vacat）",
-    "performance": "演出（形式待补）",
-    "status": "upcoming",
-    "sources": []
-  },
-  {
     "id": "show-2026-10-23-169",
     "date": "2026-10-23",
     "endDate": "2026-10-25",
@@ -32,7 +44,7 @@
     "location": "海口，中国",
     "event": "明日公园",
     "performance": "工作坊 + 演出（连续三天）",
-    "status": "upcoming",
+    "status": "artist-confirmed",
     "sources": []
   },
   {
@@ -44,20 +56,19 @@
     "location": "Berlin，德国",
     "event": "SaltyAcid",
     "performance": "Web DJ，19:00",
-    "status": "upcoming",
-    "sources": [],
-    "time": "19:00"
+    "status": "artist-confirmed",
+    "sources": []
   },
   {
-    "id": "show-2026-10-06-167",
-    "date": "2026-10-06",
+    "id": "show-2026-10-08-353854869d42a654",
+    "date": "2026-10-08",
     "endDate": null,
     "dateUncertain": false,
     "year": 2026,
     "location": "Hamburg，德国",
     "event": "AIPPI",
     "performance": "Panel Speaker / 论坛嘉宾",
-    "status": "upcoming",
+    "status": "artist-confirmed",
     "sources": []
   },
   {
@@ -69,7 +80,7 @@
     "location": "上海，中国",
     "event": "Reactor",
     "performance": "Web DJ",
-    "status": "upcoming",
+    "status": "artist-confirmed",
     "sources": []
   },
   {
@@ -81,7 +92,7 @@
     "location": "上海，中国",
     "event": "illum",
     "performance": "Web DJ",
-    "status": "upcoming",
+    "status": "artist-confirmed",
     "sources": []
   },
   {
@@ -93,9 +104,8 @@
     "location": "上海，中国",
     "event": "育音堂小镇 C厅",
     "performance": "Live Set，20:00；拼盘",
-    "status": "upcoming",
-    "sources": [],
-    "time": "20:00"
+    "status": "artist-confirmed",
+    "sources": []
   },
   {
     "id": "show-2026-07-17-162",
